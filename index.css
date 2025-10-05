@@ -1,0 +1,89 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins' sans-serif;
+}
+
+body{
+    height: 100vh;
+    background-color: #d07cd57c;
+    padding: 0 12%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px ;
+}
+.logo{
+font-weight: 800;
+font-size: 25px;
+color: #0b0b0b;
+}
+a{
+text-decoration: none;
+}
+
+.Menu{
+color: #000;
+}
+.Menu ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+.texto{
+    padding: 10px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 15px;
+    background-color: #7852d178;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.texto:hover{
+    background-color: #260aaedd;
+}
+
+.first{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 10px 20px;
+}
+.first h4{
+    font-family: 'Monsieur La Doulaise',sans-serif;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+.first h1{
+    font-size: 30px;
+    color: #ffffff;
+    line-height: 50px;
+}
+
+.image{
+    margin: 50px 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.image img{
+    width: 20%;
+    height: 350px; 
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+
+
